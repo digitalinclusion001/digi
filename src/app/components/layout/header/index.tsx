@@ -71,6 +71,7 @@ export default function Header() {
               <NavItem onDark={onDark} href="/">Home</NavItem>
               <NavItem onDark={onDark} href="/about">About</NavItem>
               <NavItem onDark={onDark} href="/services">Our Services</NavItem>
+              <NavItem onDark={onDark} href="/gala">Gala 2027</NavItem>
               <NavItem onDark={onDark} href="/donate">Donate</NavItem>
               <NavItem onDark={onDark} href="/partner">Partner</NavItem>
               <NavItem onDark={onDark} href="/blog">Blog and Case Studies</NavItem>
@@ -118,6 +119,12 @@ export default function Header() {
 
             <MobileNavItem delay={4} href="/services" onClick={() => setMenuOpen(false)}>
               OUR SERVICES
+            </MobileNavItem>
+
+            <Divider />  
+
+            <MobileNavItem delay={5} href="/gala" onClick={() => setMenuOpen(false)}>
+              GALA 2027
             </MobileNavItem>
 
             <Divider />
